@@ -1,0 +1,12 @@
+# Normaliza los finales de línea para que el README y el código se vean igual
+# en Windows, macOS y Linux (y en GitHub).
+* text=auto eol=lf
+
+# Binarios
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
